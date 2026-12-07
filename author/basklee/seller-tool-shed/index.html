@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Basklee">
+<meta name="description" content="How the Basklee team used Claude Code to build and test a free tool that shows what a shop keeps from a sale.">
+<title>What a shop keeps from a sale · Seller Tool Shed</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; color: #19271f; background: #f7f8f2; font: 1.03rem/1.6 'DM Sans', system-ui, sans-serif; }
+main { max-width: 48rem; margin: 0 auto; padding: clamp(1.3rem, 6vw, 4rem); }
+h1, h2 { line-height: 1.13; }
+h1 { max-width: 11em; margin: .55em 0 .3em; font-size: clamp(2.7rem, 8vw, 4.8rem); letter-spacing: -.055em; }
+h2 { margin: 2rem 0 .5rem; font-size: 1.28rem; }
+p { max-width: 60ch; }
+.by { margin: 0; color: #426349; }
+table { width: 100%; margin: 1.2rem 0; background: #fff; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+caption, th, td { padding: .65rem .8rem; text-align: left; }
+caption { padding-left: 0; color: #425948; }
+th, td { border-bottom: 1px solid #dce5db; }
+th:last-child, td:last-child { text-align: right; }
+a { color: #185837; text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid #35774b; outline-offset: 3px; }
+@media (max-width: 380px) { th, td { padding: .45rem; } }
+</style>
+</head>
+<body><main>
+<p class="by">Basklee · Seller Tool Shed</p>
+<h1>What does a shop keep from a sale?</h1>
+<p>We used Claude Code to build and test a collection of free calculators for online sellers. A shop comparing two selling prices needs to know how much money each leaves and what share of the sale that represents.</p>
+<h2>One order with a $25 cost</h2>
+<table><caption>Figures before fees, postage and other expenses</caption><thead><tr><th scope="col">Selling price</th><th scope="col">Profit</th><th scope="col">Margin</th></tr></thead><tbody><tr><td>$40</td><td>$15</td><td>37.5%</td></tr><tr><td>$25</td><td>$0</td><td>0%</td></tr><tr><td>$20</td><td>−$5</td><td>−25%</td></tr></tbody></table>
+<h2>How we checked the output</h2>
+<p>On the $40 sale, dividing the $15 profit by the $40 price gives a 37.5% margin. Dividing that same profit by the $25 cost gives a 60% markup. We checked the output against hand calculations and tried a break-even sale. Labelling the denominator helps a seller see why the two percentages differ.</p>
+<p>Enter your own figures in the <a href="https://sellertoolshed.com/profit-margin-calculator/">profit margin calculator</a>. The <a href="https://sellertoolshed.com/">full collection</a> also covers marketplace fees, printable labels, inventory and shipping. It works in a browser in English and Russian.</p>
+</main></body></html>
